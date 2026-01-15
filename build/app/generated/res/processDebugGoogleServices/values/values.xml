@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">598343904084</string>
+    <string name="google_api_key" translatable="false">AIzaSyDwoPK_bhb2BLY3hNmG1-OPCINUXw8VmQY</string>
+    <string name="google_app_id" translatable="false">1:598343904084:android:b0dd41f54db38dafe376c1</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDwoPK_bhb2BLY3hNmG1-OPCINUXw8VmQY</string>
+    <string name="google_storage_bucket" translatable="false">genovia-35b32.firebasestorage.app</string>
+    <string name="project_id" translatable="false">genovia-35b32</string>
+</resources>

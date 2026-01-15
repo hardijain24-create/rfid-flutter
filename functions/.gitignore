@@ -1,0 +1,22 @@
+node_modules/
+*.local
+# Secrets
+.env
+
+# Flutter
+build/
+.dart_tool/
+.packages
+.pub/
+
+# Firebase
+node_modules/
+
+# Android
+*.apk
+*.aab
+
+# IDE
+.idea/
+.vscode/
+*.iml

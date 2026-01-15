@@ -20,3 +20,18 @@ node_modules/
 .idea/
 .vscode/
 *.iml
+
+# Flutter build
+build/
+.dart_tool/
+
+# Android artifacts
+*.apk
+*.aab
+
+# Node
+node_modules/
+
+# Secrets
+.env
+
